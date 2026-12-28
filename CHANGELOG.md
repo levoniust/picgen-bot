@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- Security: Pillow 13.0.0 and aiohttp 3.14.5 close 60 known holes in the picture and network packages. Nothing changes in how the bot works.
+
 ## 1.4.0
 
 - `/say` gets a `mood` option (scared, excited, frustrated, whisper, shout...): the voice says it that way. New settings `speech.moods` (the suggestions) and `speech.mood_format` (how the mood is sent, default `[mood] ` in front of the text, for voice servers that read bracket cues).
